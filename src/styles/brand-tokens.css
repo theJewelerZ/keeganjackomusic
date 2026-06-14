@@ -1,0 +1,169 @@
+:root {
+  --color-midnight-asphalt: #121418;
+  --color-whiskey-amber: #A56A2A;
+  --color-bone-white: #F3EDE4;
+  --color-oxidized-copper: #7D5A45;
+  --color-faded-denim: #4E6272;
+
+  --color-blacktop: #090A0C;
+  --color-charcoal-stage: #1C1F24;
+  --color-amp-gray: #2C3036;
+  --color-smoke: #C9C0B5;
+  --color-aged-paper: #E6D8C6;
+  --color-bourbon-glow: #C98235;
+  --color-rust-red: #8B3F2F;
+  --color-night-blue: #1F2B36;
+
+  --background: var(--color-blacktop);
+  --foreground: var(--color-bone-white);
+
+  --surface: var(--color-charcoal-stage);
+  --surface-muted: var(--color-amp-gray);
+
+  --primary: var(--color-whiskey-amber);
+  --primary-hover: var(--color-bourbon-glow);
+
+  --secondary: var(--color-faded-denim);
+  --accent: var(--color-oxidized-copper);
+
+  --border-subtle: rgba(243, 237, 228, 0.14);
+  --border-strong: rgba(243, 237, 228, 0.34);
+
+  --text-muted: var(--color-smoke);
+  --text-soft: var(--color-aged-paper);
+
+  --font-heading: "Oswald", "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Inter", "Manrope", system-ui, sans-serif;
+  --font-label: "Barlow Condensed", "Inter", sans-serif;
+
+  --tracking-heading: -0.035em;
+  --tracking-label: 0.14em;
+
+  --container-max: 1180px;
+  --container-wide: 1440px;
+
+  --space-section-sm: 4rem;
+  --space-section-md: 6rem;
+  --space-section-lg: 8rem;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 2rem;
+
+  --shadow-stage: 0 24px 80px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 40px rgba(165, 106, 42, 0.28);
+}
+
+html {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(165, 106, 42, 0.12), transparent 32rem),
+    radial-gradient(circle at bottom right, rgba(78, 98, 114, 0.14), transparent 36rem),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+.kjm-container {
+  width: min(100% - 2rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.kjm-container-wide {
+  width: min(100% - 2rem, var(--container-wide));
+  margin-inline: auto;
+}
+
+.kjm-section {
+  padding-block: var(--space-section-md);
+}
+
+.kjm-eyebrow {
+  font-family: var(--font-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.kjm-heading {
+  font-family: var(--font-heading);
+  letter-spacing: var(--tracking-heading);
+  text-transform: uppercase;
+  line-height: 0.92;
+}
+
+.kjm-card {
+  background: linear-gradient(180deg, rgba(28, 31, 36, 0.96), rgba(18, 20, 24, 0.96));
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-stage);
+}
+
+.kjm-button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--color-blacktop);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 1.3rem;
+  transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.kjm-button-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-glow);
+}
+
+.kjm-button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  color: var(--foreground);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 1.3rem;
+  transition: transform 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.kjm-button-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.kjm-hero-overlay {
+  background:
+    linear-gradient(90deg, rgba(9, 10, 12, 0.94), rgba(9, 10, 12, 0.54), rgba(9, 10, 12, 0.88)),
+    linear-gradient(180deg, rgba(9, 10, 12, 0.3), rgba(9, 10, 12, 0.95));
+}
+
+.kjm-grain {
+  position: relative;
+}
+
+.kjm-grain::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+  mix-blend-mode: overlay;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.08) 0 1px, transparent 1px),
+    radial-gradient(circle at 70% 60%, rgba(255,255,255,0.05) 0 1px, transparent 1px);
+  background-size: 18px 18px, 23px 23px;
+}
