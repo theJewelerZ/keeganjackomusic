@@ -1,10 +1,26 @@
 import type { Metadata } from "next";
 import { PageShell } from "@/components/site/page-shell";
+import { defaultDescription, siteName, titleTemplate } from "@/lib/site-metadata";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Keegan Jacko Music",
-  description: "Road-tested country with a rock edge.",
+  title: {
+    default: siteName,
+    template: titleTemplate,
+  },
+  description: defaultDescription,
+  openGraph: {
+    title: siteName,
+    description: defaultDescription,
+    siteName,
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: siteName,
+    description: defaultDescription,
+  },
+  // TODO: Add Open Graph images after approved artist assets exist in the repo.
 };
 
 export default function RootLayout({

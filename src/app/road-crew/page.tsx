@@ -1,4 +1,7 @@
 import { PlaceholderPage } from "@/components/site/placeholder-page";
+import { buildRouteMetadata } from "@/lib/site-metadata";
+
+export const metadata = buildRouteMetadata("/road-crew");
 
 export default function RoadCrewPage() {
   return (
