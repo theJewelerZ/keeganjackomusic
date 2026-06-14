@@ -1,3 +1,7 @@
+import { buildRouteMetadata } from "@/lib/site-metadata";
+
+export const metadata = buildRouteMetadata("/");
+
 export default function Home() {
   return (
     <section className="kjm-section">
