@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PageShell } from "@/components/site/page-shell";
+import { SiteShell } from "@/components/site/site-shell";
 import { defaultDescription, siteName, titleTemplate } from "@/lib/site-metadata";
 import "./globals.css";
 
@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <PageShell>{children}</PageShell>
+        <SiteShell>{children}</SiteShell>
       </body>
     </html>
   );

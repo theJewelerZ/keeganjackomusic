@@ -1,0 +1,9 @@
+# Press Assets
+
+Needed assets:
+
+* Approved bios: NEEDS ARTIST CONFIRMATION
+* One-sheet: NEEDS ARTIST CONFIRMATION
+* Stage plot: NEEDS ARTIST CONFIRMATION
+* Tech rider: NEEDS ARTIST CONFIRMATION
+* Press contact details: NEEDS ARTIST CONFIRMATION

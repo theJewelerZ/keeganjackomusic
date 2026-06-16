@@ -1,34 +1,30 @@
 import Link from "next/link";
+import { siteNavItems } from "./site-nav";
 
-const footerLinks = [
-  { label: "Music", href: "/music" },
-  { label: "Tour", href: "/tour" },
-  { label: "Video", href: "/video" },
-  { label: "Road Crew", href: "/road-crew" },
-  { label: "Press / EPK", href: "/press" },
-  { label: "Booking", href: "/booking" },
-];
-
-const confirmationItems = [
-  "Booking contact: NEEDS ARTIST CONFIRMATION",
-  "Management contact: NEEDS ARTIST CONFIRMATION",
-  "Press contact: NEEDS ARTIST CONFIRMATION",
-  "Official social links: NEEDS ARTIST CONFIRMATION",
+const socialPlaceholders = [
+  "Facebook",
+  "Instagram",
+  "YouTube",
+  "Spotify",
+  "Apple Music",
 ];
 
 export function SiteFooter() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer className="border-t border-[var(--border-subtle)] bg-blacktop/60">
-      <div className="kjm-container-wide grid gap-10 py-12 lg:grid-cols-[1.2fr_0.8fr_1fr]">
+      <div className="kjm-container-wide grid gap-10 py-12 lg:grid-cols-[1.1fr_0.8fr_1fr]">
         <div>
-          <p className="kjm-eyebrow mb-4">Official artist hub</p>
+          <p className="kjm-eyebrow mb-4">Official artist platform</p>
           <p className="font-heading text-4xl font-black uppercase tracking-[var(--tracking-heading)]">
             Keegan Jacko Music
           </p>
           <p className="mt-4 max-w-md text-sm leading-6 text-text-muted">
-            Road-tested country with a rock edge. Full artist biography,
-            booking details, social links, and press assets require artist
-            confirmation.
+            Road-tested country with a rock edge.
+          </p>
+          <p className="mt-8 text-xs uppercase tracking-[0.12em] text-text-muted">
+            Copyright {currentYear} Keegan Jacko Music.
           </p>
         </div>
 
@@ -37,7 +33,7 @@ export function SiteFooter() {
             Explore
           </p>
           <ul className="grid gap-3 text-sm text-text-muted">
-            {footerLinks.map((link) => (
+            {siteNavItems.map((link) => (
               <li key={link.href}>
                 <Link
                   className="transition-colors hover:text-primary focus-visible:text-primary focus-visible:outline-none"
@@ -52,11 +48,13 @@ export function SiteFooter() {
 
         <div>
           <p className="mb-4 font-label text-sm font-bold uppercase tracking-[var(--tracking-label)] text-text-soft">
-            Confirmation Needed
+            Social
           </p>
           <ul className="grid gap-3 text-sm leading-6 text-text-muted">
-            {confirmationItems.map((item) => (
-              <li key={item}>{item}</li>
+            {socialPlaceholders.map((platform) => (
+              <li key={platform}>
+                {platform}: NEEDS ARTIST CONFIRMATION
+              </li>
             ))}
           </ul>
         </div>
