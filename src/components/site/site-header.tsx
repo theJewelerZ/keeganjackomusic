@@ -7,11 +7,11 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-[var(--border-subtle)] bg-background/90 backdrop-blur-md">
       <div className="kjm-container-wide flex min-h-20 flex-col justify-center gap-4 py-4">
         <div className="flex items-center justify-between gap-4">
-        <Link
-          className="group flex items-center gap-3"
-          href="/"
-          aria-label="Keegan Jacko Music home"
-        >
+          <Link
+            className="group flex items-center gap-3"
+            href="/"
+            aria-label="Keegan Jacko Music home"
+          >
             <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-strong)] bg-surface font-heading text-lg font-black text-primary transition-colors group-hover:border-primary">
               KJ
             </span>
@@ -28,7 +28,7 @@ export function SiteHeader() {
           <MobileNav />
         </div>
 
-        <div className="hidden items-center justify-between gap-6 lg:flex">
+        <div className="kjm-desktop-header items-center justify-between gap-6">
           <SiteNav />
 
           <div className="flex shrink-0 flex-wrap gap-3">

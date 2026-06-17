@@ -24,7 +24,7 @@ export function MobileNav() {
   }, [isOpen]);
 
   return (
-    <div className="lg:hidden">
+    <div className="kjm-mobile-nav">
       <button
         className="inline-flex min-h-11 items-center justify-center rounded-full border border-[var(--border-strong)] px-4 font-label text-sm font-bold uppercase tracking-[0.12em] text-foreground transition-colors hover:border-primary hover:text-primary focus-visible:border-primary focus-visible:text-primary focus-visible:outline-none"
         type="button"

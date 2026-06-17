@@ -26,3 +26,21 @@ button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
+
+.kjm-mobile-nav {
+  display: block;
+}
+
+.kjm-desktop-header {
+  display: none;
+}
+
+@media (min-width: 64rem) {
+  .kjm-mobile-nav {
+    display: none;
+  }
+
+  .kjm-desktop-header {
+    display: flex;
+  }
+}
